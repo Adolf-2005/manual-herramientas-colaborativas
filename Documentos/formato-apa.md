@@ -1,4 +1,3 @@
-
 # Normas APA
 
 ## Introducción
